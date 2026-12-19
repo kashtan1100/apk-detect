@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo_horizontal.png" alt="APK-Detect" width="520"></p>
+
 # APK-Detect — tergovchi yordamchisi / помощник следователя
 
 Zararli APK fayllarni **ishga tushirmasdan** tahlil qiladi, jinoyat izlarini (Telegram-bot tokeni, chat_id, server, sertifikat) ajratib oladi, turli hududlardagi ishlarni **bitta jinoyat guruhiga bog'laydi** va tergov uchun PDF xulosa tayyorlaydi.
